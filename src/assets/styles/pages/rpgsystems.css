@@ -1,0 +1,89 @@
+/* RPG Systems Page Styles */
+body,
+html {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f9f9f9;
+}
+
+.main-content {
+    padding: 20px;
+}
+
+.rpg-systems-content h2{
+    text-align: center;
+}
+
+.rpg-systems-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.card {
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    cursor: pointer;
+}
+
+.card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.card img {
+    width: 100%;
+    height: 10em;
+    object-fit: contain;    
+}
+
+.card-content {
+    padding: 15px;
+}
+
+.card-content h3 {
+    margin: 0 0 10px 0;
+    font-size: 1.25rem;
+    color: #333;
+    text-align: center;
+}
+
+.card-content p {
+    margin: 0;
+    font-size: 0.875rem;
+    color: #666;
+}
+
+@media (max-width: 768px) {
+    .system-grid {
+        grid-template-columns: 1fr;
+        /* 1 column on smaller screens */
+        max-width: 100%;
+        /* Full width on smaller screens */
+    }
+
+    .navbar .nav-links {
+        display: none;
+    }
+
+    .navbar .profile-button {
+        font-size: 14px;
+        padding: 6px 12px;
+    }
+
+    .floating-button {
+        bottom: 10px;
+        right: 10px;
+        width: 50px;
+        height: 50px;
+        font-size: 20px;
+    }
+}

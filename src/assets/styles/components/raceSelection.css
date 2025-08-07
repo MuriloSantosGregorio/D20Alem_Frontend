@@ -1,0 +1,352 @@
+/* Race Selection Styles */
+.races-container {
+  display: flex;
+  gap: 20px;
+  height: 80vh;
+}
+
+.race-list {
+  width: 30%;
+  background-color: #f8f9fa;
+  padding: 20px;
+  border-radius: 8px;
+  overflow-y: auto;
+  max-height: 100%;
+}
+
+.race-card {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px;
+  margin-bottom: 10px;
+  background-color: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.race-card.selected {
+  background-color: #007bff;
+  color: white;
+}
+
+.race-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.race-card img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+}
+
+.race-card h3 {
+  margin: 0;
+  font-size: 18px;
+  color: inherit;
+}
+
+.race-details {
+  width: 70%;
+  padding: 20px;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  overflow-y: auto;
+  max-height: 100%;
+}
+
+.race-info img {
+  width: 100%;
+  max-width: 300px;
+  height: auto;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.race-info h2 {
+  margin: 0 0 10px 0;
+  font-size: 24px;
+  color: #333;
+}
+
+.race-info h3 {
+  margin: 0 0 10px 0;
+  font-size: 20px;
+  color: #333;
+}
+
+/* Bonuses Section */
+.race-info .bonuses {
+  padding: 15px;
+  margin-bottom: 20px;
+}
+
+.race-info .bonuses h3 {
+  margin: 0 0 10px 0;
+  font-size: 18px;
+  color: #333;
+}
+
+.race-info .bonuses ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.race-info .bonuses li {
+  background-color: white;
+  padding: 5px 10px;
+  border-radius: 4px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+  color: #666;
+}
+
+/* Modular Bonuses Section */
+.race-info .modular-bonuses {
+  padding: 15px;
+  margin-bottom: 20px;
+}
+
+.race-info .modular-bonuses h3 {
+  margin: 0 0 10px 0;
+  font-size: 18px;
+  color: #333;
+}
+
+.race-info .modular-bonuses p {
+  margin: 0 0 10px 0;
+  font-size: 14px;
+  color: #666;
+}
+
+.race-info .modular-bonuses ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.race-info .modular-bonuses li {
+  background-color: white;
+  padding: 5px 10px;
+  border-radius: 4px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+  color: #666;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.race-info .modular-bonuses .dropdown {
+  position: relative;
+  display: inline-block;
+  width: 150px;
+}
+
+.race-info .modular-bonuses select {
+  width: 100%;
+  padding: 5px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  background-color: white;
+  font-size: 14px;
+  cursor: pointer;
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+}
+
+.race-info .modular-bonuses .dropdown::after {
+  content: '▼';
+  position: absolute;
+  top: 50%;
+  right: 10px;
+  transform: translateY(-50%);
+  pointer-events: none;
+  color: #666;
+}
+
+.race-info .modular-bonuses select:focus {
+  outline: none;
+  border-color: #007bff;
+  box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.25);
+}
+
+/* Traits Section */
+.race-info .traits {
+  padding: 15px;
+  margin-bottom: 20px;
+}
+
+.race-info .traits h3 {
+  margin: 0 0 10px 0;
+  font-size: 18px;
+  color: #333;
+}
+
+.race-info .traits-container {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  padding-bottom: 10px;
+}
+
+.race-info .trait-card {
+  background-color: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 15px;
+  width: 33%;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  flex: 1 1 200px; /* Flex-grow, flex-shrink, and flex-basis */
+  align-content: center;
+}
+
+.race-info .trait-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.race-info .trait-card h4 {
+  margin: 0 0 10px 0;
+  font-size: 16px;
+  color: #333;
+  text-align: center;
+}
+
+.race-info .trait-card p {
+  margin: 0;
+  font-size: 14px;
+  color: #666;
+}
+
+.race-info .trait-card .modular-trait-options {
+  margin-top: 10px;
+}
+
+.race-info .trait-card .modular-trait-options .dropdown {
+  position: relative;
+  display: inline-block;
+  width: 100%;
+}
+
+.race-info .trait-card .modular-trait-options select {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  background-color: white;
+  font-size: 14px;
+  cursor: pointer;
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+}
+
+.race-info .trait-card .modular-trait-options .dropdown::after {
+  content: '▼';
+  position: absolute;
+  top: 50%;
+  right: 10px;
+  transform: translateY(-50%);
+  pointer-events: none;
+  color: #666;
+}
+
+.race-info .trait-card .modular-trait-options select:focus {
+  outline: none;
+  border-color: #007bff;
+  box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.25);
+}
+
+/* Confirmation Button */
+.confirmation-button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.confirmation-button:hover {
+  background-color: #0056b3;
+}
+
+.confirmation-button:disabled {
+  background-color: #cccccc;
+  cursor: not-allowed;
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+  .races-container {
+    flex-direction: column;
+    height: auto;
+  }
+
+  .race-list,
+  .race-details {
+    width: 100%;
+    max-height: none;
+  }
+
+  .race-list {
+    max-height: 40vh;
+  }
+
+  .race-info .bonuses ul,
+  .race-info .modular-bonuses ul {
+    flex-direction: column;
+  }
+
+  .race-info .traits-container {
+    flex-direction: column;
+    overflow-x: visible;
+  }
+
+  .race-info .trait-card {
+    width: 100%;
+    max-width: 100%; /* Allow full width on mobile */
+  }
+}
+
+/* Add to your raceSelection.css */
+.modular-bonus-item.locked {
+  opacity: 0.8;
+  pointer-events: none;
+}
+
+.selected-attribute {
+  padding: 8px;
+  background: #f5f5f5;
+  border-radius: 4px;
+  display: inline-block;
+  min-width: 120px;
+}
+
+.race-card.locked {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.selected-trait-option {
+  padding: 8px;
+  background: #f5f5f5;
+  border-radius: 4px;
+  margin-top: 8px;
+}
